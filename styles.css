@@ -1,0 +1,157 @@
+body
+{
+    background-image: url(https://i.pinimg.com/736x/f7/4c/1c/f74c1cdce228825491ec3a283ee3645d.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0%;
+    padding: 0%;
+}
+html
+{
+    scroll-behavior:smooth;
+}
+*{
+    font-size: medium;
+}
+body 
+{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+.contact-box 
+{
+    width: 340px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+}
+.contact-box input,
+.contact-box textarea 
+{
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+.contact-box button 
+{
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #caa472;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.contact-box button:hover 
+{
+    background-color: #b89360;
+}
+body
+{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align:center;
+}
+.skill
+{
+    display:block;
+    font-size:28px;
+    color:olive;
+    margin:20px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.skill:hover
+{
+    color:darkgreen;
+    transform:scale(1.05);
+}
+
+
+/* Navigation Bar */
+nav 
+{
+    background-color: burlywood;
+    padding: 20px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav ul 
+{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li 
+{
+    display: inline;
+    margin: 0 40px;
+}
+nav ul li a 
+{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover 
+{
+    color: darkcyan;
+}
+
+/* Page Content */
+
+.container 
+{
+    display: block;
+    padding: 40px;
+    text-align: center;
+    /* border: 5px dashed #ea3654; */
+    border-radius: 10px;
+    border-color: #caa472 3px solid;
+    width: 60%;
+    margin: auto;
+}
+.container h1 
+{
+    color: palevioletred;
+}
+.container p a 
+{
+    color: darkolivegreen;
+    font-size: 30px;
+    text-decoration: none;
+}
+footer 
+{
+    background-color: rgb(131, 11, 59);
+    color: black;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+footer p
+{
+    margin: 0;
+    color:#f4f4f4;
+    font-size: 20px;
+}
+a,
+a:hover,
+a:visited,
+a:active 
+{
+  text-decoration: none;
+}
